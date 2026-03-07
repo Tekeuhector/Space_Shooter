@@ -6,6 +6,10 @@ The player controls a spaceship, shoots enemies, and survives as long as possibl
 
 ---
 
+## Gameplay
+
+![Gameplay](Screenshots//Screenshot.png)
+
 ## 🎮 Features
 
 - Player spaceship movement
